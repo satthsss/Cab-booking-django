@@ -1,0 +1,45 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>RAPIDO HOME</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+<div class="navbar">
+    <div class="logo">RAPIDO</div>
+
+    <div class="nav-links">
+        <a href="{% url 'book_ride' %}">Book Ride</a>
+        <a href="{% url 'my_rides' %}">My Rides</a>
+        <a href="{% url 'logout' %}">Logout</a>
+    </div>
+</div>
+
+<div class="home-banner">
+    <h1>Book Bike & Cab in Seconds</h1>
+    <p>Fast • Safe • Affordable</p>
+</div>
+
+<div class="vehicle-container">
+
+    <div class="vehicle-card">
+        🏍️
+        <h3>Bike</h3>
+    </div>
+
+    <div class="vehicle-card">
+        🛺
+        <h3>Auto</h3>
+    </div>
+
+    <div class="vehicle-card">
+        🚖
+        <h3>Cab</h3>
+    </div>
+
+</div>
+
+</body>
+</html>

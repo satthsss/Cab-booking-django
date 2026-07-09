@@ -1,0 +1,45 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Register - RAPIDO</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+<div class="hero">
+    <div class="card">
+
+        <h2>Create Account</h2>
+
+        <form method="POST">
+            {% csrf_token %}
+
+            <div class="input-group">
+                <input type="text" name="username" placeholder="Username">
+            </div>
+
+            <div class="input-group">
+                <input type="password" name="password" placeholder="Password">
+            </div>
+
+            <div class="input-group">
+                <input type="text" name="phone" placeholder="Phone Number">
+            </div>
+
+            <div class="input-group">
+                <select name="role">
+                    <option value="CUSTOMER">Customer</option>
+                    <option value="DRIVER">Driver</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn">Register</button>
+
+        </form>
+
+    </div>
+</div>
+
+</body>
+</html>

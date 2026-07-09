@@ -1,0 +1,42 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Rides</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+<div class="hero">
+<div class="card">
+
+<h2>My Rides</h2>
+
+{% for ride in rides %}
+
+<div class="ride-card">
+
+<h3>
+{{ ride.pickup_location }}
+→
+{{ ride.drop_location }}
+</h3>
+
+<p class="price">
+₹{{ ride.fare }}
+</p>
+
+<p>
+Status :
+<strong>{{ ride.status }}</strong>
+</p>
+
+</div>
+
+{% endfor %}
+
+</div>
+</div>
+
+</body>
+</html>

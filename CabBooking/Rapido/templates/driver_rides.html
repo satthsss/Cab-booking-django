@@ -1,0 +1,57 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Driver Rides</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+<div class="hero">
+<div class="card">
+
+<h2>Driver Rides</h2>
+
+{% for ride in rides %}
+
+<div class="ride-card">
+
+<h3>
+{{ ride.pickup_location }}
+→
+{{ ride.drop_location }}
+</h3>
+
+<p class="price">
+₹{{ ride.fare }}
+</p>
+
+<p>
+<strong>{{ ride.status }}</strong>
+</p>
+
+{% if ride.status == "ACCEPTED" %}
+<a class="btn"
+href="{% url 'update_status' ride.id 'RIDE_STARTED' %}">
+Start Ride
+</a>
+
+{% elif ride.status == "RIDE_STARTED" %}
+<a class="btn"
+href="{% url 'update_status' ride.id 'COMPLETED' %}">
+Complete Ride
+</a>
+
+{% elif ride.status == "COMPLETED" %}
+<p>✅ Ride Completed</p>
+{% endif %}
+
+</div>
+
+{% endfor %}
+
+</div>
+</div>
+
+</body>
+</html>

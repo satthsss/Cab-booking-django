@@ -1,0 +1,36 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Send OTP</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+<div class="hero">
+    <div class="card">
+
+        <div class="otp-logo">
+            🔐
+        </div>
+
+        <h2>Send OTP</h2>
+
+        <form method="POST">
+            {% csrf_token %}
+
+            <div class="input-group">
+                <input type="text" name="phone" placeholder="Enter Phone Number">
+            </div>
+
+            <button type="submit" class="btn">
+                Send OTP
+            </button>
+
+        </form>
+
+    </div>
+</div>
+
+</body>
+</html>

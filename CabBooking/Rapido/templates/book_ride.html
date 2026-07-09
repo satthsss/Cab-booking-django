@@ -1,0 +1,36 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Ride</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+<div class="hero">
+    <div class="card">
+
+        <h2>Book Ride</h2>
+
+        <form method="POST">
+            {% csrf_token %}
+
+            <div class="input-group">
+                <input type="text" name="pickup_location" placeholder="Pickup Location">
+            </div>
+
+            <div class="input-group">
+                <input type="text" name="drop_location" placeholder="Drop Location">
+            </div>
+
+            <button type="submit" class="btn">
+                Book Ride
+            </button>
+
+        </form>
+
+    </div>
+</div>
+
+</body>
+</html>
