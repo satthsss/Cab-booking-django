@@ -219,8 +219,8 @@ The app includes the following pages: Home, Register, Login, Send OTP, Verify OT
 Sathishkumar D
 First Django project — built to learn full-stack web development with Python & Django.
 
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [your-linkedin](https://linkedin.com/in/your-linkedin)
+- GitHub: (https://github.com/satthsss)
+- LinkedIn: (https://www.linkedin.com/in/satthsss)
 
 ---
 
